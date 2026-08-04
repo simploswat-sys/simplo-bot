@@ -9,7 +9,7 @@ const pino = require("pino");
 const fs = require("fs");
 const path = require("path");
 
-const config = require("./config/config.js");
+const config = require("./config.js");
 
 const SESSION_DIR = path.join(__dirname, "session");
 
