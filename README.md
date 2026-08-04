@@ -3,16 +3,12 @@
   <br/><br/>
   <img src="Emperorbot-whatsapp_20260705_141230_0000.png" alt="EmperorBot Logo" width="150"/>
   <br/>
-  <img src="1" alt="EmperorBot Banner" width="50%"/>
-  <br/><br/>
-  <img src="2" alt="EmperorBot Logo" width="150"/>
-  <br/>
   <h1>🤖 $imploBot - WhatsApp Bot Ultimate</h1>
 </div>
 
 ---
 
-**🤖 EmperorBot** - Le bot WhatsApp ultime avec +60 commandes !
+**🤖 SIMPLO_Bot** - Le bot WhatsApp ultime avec +60 commandes !
 
 ## 📋 COMMANDES COMPLÈTES
 

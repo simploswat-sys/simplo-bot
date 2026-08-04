@@ -90,7 +90,7 @@ async function startBot() {
         if (connection === "open") {
           console.log("");
           console.log("====================================");
-          console.log("✅ EMPERORBOT CONNECTÉ À WHATSAPP");
+          console.log("✅ $implo-bot CONNECTÉ À WHATSAPP");
           console.log("👑 Bot : " + config.BOT_NAME);
           console.log("👤 Créateur : " + config.OWNER_NAME);
           console.log("====================================");
@@ -146,7 +146,7 @@ async function startBot() {
           await sock.sendMessage(jid, {
             text:
               "🏓 Pong !\n\n" +
-              "👑 EmperorBot est actif.\n" +
+              "👑 $implo-bot est actif.\n" +
               `🤖 Version : ${config.VERSION || "1.0.0"}`
           });
         }
@@ -170,7 +170,7 @@ async function startBot() {
 }
 
 console.log("====================================");
-console.log("👑 EMPERORBOT WHATSAPP");
+console.log("👑 $implo-bot WHATSAPP");
 console.log("🚀 Démarrage...");
 console.log("====================================");
 
